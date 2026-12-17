@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#9D174D">Four ways fluid and solutes move</text>
+  <g>
+    <rect x="15" y="45" width="170" height="235" rx="10" fill="#FDF2F8" stroke="#DB2777"/>
+    <text x="100" y="70" text-anchor="middle" font-weight="bold" fill="#9D174D">Osmosis</text>
+    <line x1="100" y1="90" x2="100" y2="200" stroke="#C2185B" stroke-dasharray="4 3"/>
+    <circle cx="140" cy="110" r="5" fill="#9D174D"/><circle cx="160" cy="135" r="5" fill="#9D174D"/><circle cx="135" cy="160" r="5" fill="#9D174D"/><circle cx="160" cy="180" r="5" fill="#9D174D"/>
+    <circle cx="60" cy="140" r="5" fill="#9D174D"/>
+    <path d="M45 120 H90" stroke="#DB2777" stroke-width="3" marker-end="url(#a)"/>
+    <text x="100" y="225" text-anchor="middle">Water moves toward</text>
+    <text x="100" y="242" text-anchor="middle">the side with</text>
+    <text x="100" y="259" text-anchor="middle">more solute</text>
+  </g>
+  <g>
+    <rect x="200" y="45" width="170" height="235" rx="10" fill="#FDF2F8" stroke="#DB2777"/>
+    <text x="285" y="70" text-anchor="middle" font-weight="bold" fill="#9D174D">Diffusion</text>
+    <line x1="285" y1="90" x2="285" y2="200" stroke="#C2185B" stroke-dasharray="4 3"/>
+    <circle cx="225" cy="110" r="5" fill="#9D174D"/><circle cx="250" cy="130" r="5" fill="#9D174D"/><circle cx="230" cy="155" r="5" fill="#9D174D"/><circle cx="255" cy="180" r="5" fill="#9D174D"/><circle cx="325" cy="150" r="5" fill="#9D174D"/>
+    <path d="M250 150 H340" stroke="#DB2777" stroke-width="3" marker-end="url(#a)"/>
+    <text x="285" y="225" text-anchor="middle">Solutes move from</text>
+    <text x="285" y="242" text-anchor="middle">higher to lower</text>
+    <text x="285" y="259" text-anchor="middle">concentration</text>
+  </g>
+  <g>
+    <rect x="385" y="45" width="170" height="235" rx="10" fill="#FDF2F8" stroke="#DB2777"/>
+    <text x="470" y="70" text-anchor="middle" font-weight="bold" fill="#9D174D">Filtration</text>
+    <rect x="405" y="95" width="130" height="40" rx="18" fill="#FCE7F3" stroke="#C2185B"/>
+    <text x="470" y="120" text-anchor="middle" font-size="12">capillary: high pressure</text>
+    <path d="M470 137 V185" stroke="#DB2777" stroke-width="3" marker-end="url(#a)"/>
+    <text x="470" y="203" text-anchor="middle" font-size="12">tissue: lower pressure</text>
+    <text x="470" y="235" text-anchor="middle">Water and solutes</text>
+    <text x="470" y="252" text-anchor="middle">pushed out by</text>
+    <text x="470" y="269" text-anchor="middle">hydrostatic pressure</text>
+  </g>
+  <g>
+    <rect x="570" y="45" width="175" height="235" rx="10" fill="#FDF2F8" stroke="#DB2777"/>
+    <text x="657" y="70" text-anchor="middle" font-weight="bold" fill="#9D174D">Active transport</text>
+    <circle cx="657" cy="145" r="42" fill="#FCE7F3" stroke="#C2185B"/>
+    <text x="657" y="141" text-anchor="middle" font-size="12">cell</text>
+    <text x="657" y="157" text-anchor="middle" font-size="12">K+ high inside</text>
+    <text x="657" y="207" text-anchor="middle" font-size="12">Na+ high outside</text>
+    <path d="M700 120 C730 120 730 170 700 170" fill="none" stroke="#DB2777" stroke-width="3" marker-end="url(#a)"/>
+    <text x="657" y="235" text-anchor="middle">The Na/K pump uses</text>
+    <text x="657" y="252" text-anchor="middle">energy to keep the</text>
+    <text x="657" y="269" text-anchor="middle">gradient in place</text>
+  </g>
+  <defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#DB2777"/></marker></defs>
+</svg>
